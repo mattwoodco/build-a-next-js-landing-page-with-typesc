@@ -1,0 +1,45 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./src/*"],
+      "jest": ["./node_modules_new/jest/build/index.d.ts"],
+      "next": ["./node_modules_new/next/index.d.ts"],
+      "next/*": ["./node_modules_new/next/*"],
+      "react": ["./node_modules_new/@types/react/index.d.ts"],
+      "react-dom": ["./node_modules_new/@types/react-dom/index.d.ts"],
+      "@testing-library/react": ["./node_modules_new/@testing-library/react/types/index.d.ts"],
+      "@testing-library/jest-dom": ["./node_modules_new/@testing-library/jest-dom/types/index.d.ts"]
+    },
+    "typeRoots": [
+      "./node_modules_new/@types",
+      "/tmp/test-deps/node_modules/@types"
+    ]
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.mts"
+  ],
+  "exclude": ["node_modules", "node_modules_new"]
+}
